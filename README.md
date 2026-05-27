@@ -37,4 +37,4 @@ Structure du projet
 
 Notes
 
-Ce dépôt est un prototype complet pour démarrer. Les autres modules (facturation, personnel, exports PDF/XLSX, graphiques avancés) sont à compléter et suivent la même architecture.
+Ce dépôt est un prototype complet pour démarrer. Les autres modules (facturation, personnel, exports PDF/XLSX, graphiques avancés) sont une version future .
